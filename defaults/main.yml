@@ -1,6 +1,6 @@
 ---
 # defaults file for sops
-sops_ver: v3.10.2
+sops_ver: v3.13.3
 sops_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -92,3 +92,66 @@ sops_checksums:
     linux.amd64: sha256:79b0f844237bd4b0446e4dc884dbc1765fc7dedc3968f743d5949c6f2e701739
     # https://github.com/getsops/sops/releases/download/v3.10.2/sops-v3.10.2.linux.arm64
     linux.arm64: sha256:e91ddc04e6a78f5aed9e4fc347a279b539c43b74d99e6b8078e2f2f6f5b309f5
+  v3.11.0:
+    # https://github.com/getsops/sops/releases/download/v3.11.0/sops-v3.11.0.darwin.arm64
+    darwin.arm64: sha256:45e7562b1f5d022c4d7a4e4c3d1b7b1a7ee6c328356629286cfd18a394b00e7c
+    # https://github.com/getsops/sops/releases/download/v3.11.0/sops-v3.11.0.darwin.amd64
+    darwin.amd64: sha256:c36583e178f7e83b947044b292e106e79615f7725f75cb147045fb0c81953e2b
+    # https://github.com/getsops/sops/releases/download/v3.11.0/sops-v3.11.0.linux.amd64
+    linux.amd64: sha256:775f1384d55decfad228e7196a3f683791914f92a473f78fc47700531c29dfef
+    # https://github.com/getsops/sops/releases/download/v3.11.0/sops-v3.11.0.linux.arm64
+    linux.arm64: sha256:c71d32f74b3a73ce283affe6ed36e221a8f1476c3d37963f60bd962fb1676681
+  v3.12.1:
+    # https://github.com/getsops/sops/releases/download/v3.12.1/sops-v3.12.1.darwin.arm64
+    darwin.arm64: sha256:3a23c388e2d7b9beff306f4817d197698b1d9ddf01c10020470c94225435e901
+    # https://github.com/getsops/sops/releases/download/v3.12.1/sops-v3.12.1.darwin.amd64
+    darwin.amd64: sha256:d6d296499e08d62325d933e4572fe8b6b9b11d0c08ee00d09b518a2731814c7b
+    # https://github.com/getsops/sops/releases/download/v3.12.1/sops-v3.12.1.linux.amd64
+    linux.amd64: sha256:cf3136d20a6004405c986a48e179c3c7a731f777fbf105a37bd5dac5c9047100
+    # https://github.com/getsops/sops/releases/download/v3.12.1/sops-v3.12.1.linux.arm64
+    linux.arm64: sha256:c7904d07bf1fb3ffdc329b0103ce70ff6a884aa7af7931427402bea0c09cc522
+  v3.12.2:
+    # https://github.com/getsops/sops/releases/download/v3.12.2/sops-v3.12.2.darwin.arm64
+    darwin.arm64: sha256:284edc64acf91ca249f227ffa2b444632656e4e1ac02baa26bed7051a7d51ce5
+    # https://github.com/getsops/sops/releases/download/v3.12.2/sops-v3.12.2.darwin.amd64
+    darwin.amd64: sha256:767c0dcb42e052fd6f2ac17d4473eca6f5fc4910e2b70127f1308d86c606c022
+    # https://github.com/getsops/sops/releases/download/v3.12.2/sops-v3.12.2.linux.amd64
+    linux.amd64: sha256:14e2e1ba3bef31e74b70cf0b674f6443c80f6c5f3df15d05ffc57c34851b4998
+    # https://github.com/getsops/sops/releases/download/v3.12.2/sops-v3.12.2.linux.arm64
+    linux.arm64: sha256:f66de6f528dca946e910d74fa36a62a7714c11d0db16bd3c9bd8acf73b66704b
+  v3.13.0:
+    # https://github.com/getsops/sops/releases/download/v3.13.0/sops-v3.13.0.darwin.arm64
+    darwin.arm64: sha256:f2ec6a0f5f22aaef3723e5898d921751bc113834dd3d3b1af9c59ca18794069c
+    # https://github.com/getsops/sops/releases/download/v3.13.0/sops-v3.13.0.darwin.amd64
+    darwin.amd64: sha256:9020a2369bb348fc94cbaddc086c2e6b0b86c83beef0d5ac6e60d7db6d8c257f
+    # https://github.com/getsops/sops/releases/download/v3.13.0/sops-v3.13.0.linux.amd64
+    linux.amd64: sha256:f2e5ed5e57376789b0e12793adc848e54c2338906e51392246dd03461b320157
+    # https://github.com/getsops/sops/releases/download/v3.13.0/sops-v3.13.0.linux.arm64
+    linux.arm64: sha256:ca39dc61be763583c12690e4c55883449c6997274f5c24757f1fd86f7e47acd8
+  v3.13.1:
+    # https://github.com/getsops/sops/releases/download/v3.13.1/sops-v3.13.1.darwin.arm64
+    darwin.arm64: sha256:a2c0dd37eb031068af6ef213b78cfa67b7f1afd76c2e5cc404257f42bbc8367d
+    # https://github.com/getsops/sops/releases/download/v3.13.1/sops-v3.13.1.darwin.amd64
+    darwin.amd64: sha256:dad79d1b1dea767ca38ffaa50e10330a3e807dd13c853ef9c880567acef4f1ef
+    # https://github.com/getsops/sops/releases/download/v3.13.1/sops-v3.13.1.linux.amd64
+    linux.amd64: sha256:620a9d7e3352ababeca6908cea24a6e8b14ce89a448ddbd3f94f1ef3398f470a
+    # https://github.com/getsops/sops/releases/download/v3.13.1/sops-v3.13.1.linux.arm64
+    linux.arm64: sha256:19576fb1734dbf8fb77eda0cf0f3a2218f99bf4d33b814318e5e10d6babb9820
+  v3.13.2:
+    # https://github.com/getsops/sops/releases/download/v3.13.2/sops-v3.13.2.darwin.arm64
+    darwin.arm64: sha256:412c475b52f167f1facd75d564422ffd1fa5302aaa7a404bdf4e30087e04b5a8
+    # https://github.com/getsops/sops/releases/download/v3.13.2/sops-v3.13.2.darwin.amd64
+    darwin.amd64: sha256:5a66836229ff4a73779b19644b6db28fd574a6b995c15fc333469b2f93ee2acd
+    # https://github.com/getsops/sops/releases/download/v3.13.2/sops-v3.13.2.linux.amd64
+    linux.amd64: sha256:154dfe4cd70554bdd82b98e4cd4acf191d43d01ead6f00a73477aa44c4ac42ef
+    # https://github.com/getsops/sops/releases/download/v3.13.2/sops-v3.13.2.linux.arm64
+    linux.arm64: sha256:78abf2e15c86250a1553ae6f53aba96be6b2a8126f160b1534959add3467ad76
+  v3.13.3:
+    # https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.darwin.arm64
+    darwin.arm64: sha256:b97c0d434aab577dc40310e8d22ff9e45eef4c80638ab978daae9b4681c59286
+    # https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.darwin.amd64
+    darwin.amd64: sha256:42162d5cef10b74fcf80a045a70e658d7ce6e63d6ea1be6f347e44015714468d
+    # https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.amd64
+    linux.amd64: sha256:e5bec3346a873ae91d871550f3e698c1aad962aff462a080e40f25fde17fef6b
+    # https://github.com/getsops/sops/releases/download/v3.13.3/sops-v3.13.3.linux.arm64
+    linux.arm64: sha256:53b0abacd38ef1b12a66d6c100956691b9cefce018d91f81e73ddf7438b94d77
